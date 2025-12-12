@@ -1,0 +1,8 @@
+.thumbnail_wrapper {
+    max-width: 1000px;
+}
+
+.thumbnail_img {
+    width: 100%;
+    object-fit: cover;
+}
